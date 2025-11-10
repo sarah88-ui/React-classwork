@@ -26,7 +26,7 @@ const handleUpdate = async(e) => {
   e.preventDefault()
   setLoading(true)
   try {
-    const res = await axios.put(`https://students-learning-api.onrender.com/api/auth/update/${id}`, payload)
+    const res = await axios.put(`${import.meta.env.VITE_BASE_URL}/api/auth/update/${id}`, payload)
     console.log(res.data)
     setLoading(false)
     navigate('/user')

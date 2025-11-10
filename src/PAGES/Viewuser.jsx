@@ -20,7 +20,7 @@ const UserDetails = () => {
 
         try {
             const res = await
-            axios.get(`https://students-learning-api.onrender.com/api/auth/${id}`)
+            axios.get(`${import.meta.env.VITE_BASE_URL}/api/auth/${id}`)
             setUser(res)
             console.log(res)
 

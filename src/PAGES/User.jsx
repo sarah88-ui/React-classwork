@@ -20,7 +20,7 @@ const UsersList = () => {
   const [users, setUsers] = useState([]) 
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState('')
-  const api = 'https://students-learning-api.onrender.com/api/auth'
+  const api = `${import.meta.env.VITE_BASE_URL}/api/auth`
 
   useEffect(() =>{
     const fetchUsers =async () =>{
